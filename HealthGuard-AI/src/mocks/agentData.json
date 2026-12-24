@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Patient Agent",
+    "description": "Manages patient data and routing.",
+    "status": "SUCCESS",
+    "link": "/agent/1"
+  },
+  {
+    "id": 2,
+    "name": "Hospital Agent",
+    "description": "Handles hospital resource allocation.",
+    "status": "ERROR",
+    "link": "/agent/2"
+  },
+  {
+    "id": 3,
+    "name": "Resource Optimizer Agent",
+    "description": "Forecasts resource needs and optimizes distribution.",
+    "status": "SUCCESS",
+    "link": "/agents/resource-optimizer"
+  }
+]
